@@ -1,0 +1,31 @@
+{
+  "books": [
+    {
+      "title": "The Lord of the Rings",
+      "authors": ["J.R.R. Tolkien"],
+      "genre": "Fantasy",
+      "publisher": "George Allen & Unwin",
+      "publication_date": "1954-07-29",
+      "quantity": 8,
+      "price": 22.99
+    },
+    {
+      "title": "The Hobbit",
+      "authors": ["J.R.R. Tolkien"],
+      "genre": "Fantasy",
+      "publisher": "George Allen & Unwin",
+      "publication_date": "1937-09-21",
+      "quantity": 12,
+      "price": 15.99
+    },
+    {
+      "title": "Green Eggs and Ham",
+      "authors": ["Dr. Seuss"],
+      "genre": "Children's Literature",
+      "publisher": "Random House",
+      "publication_date": "1960-08-12",
+      "quantity": 20,
+      "price": 6.99
+    }
+  ]
+}
