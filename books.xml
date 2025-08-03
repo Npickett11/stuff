@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory>
+  <book>
+    <title>The Lord of the Rings</title>
+    <authors>
+      <author>J.R.R. Tolkien</author>
+    </authors>
+    <genre>Fantasy</genre>
+    <publisher>George Allen &amp; Unwin</publisher>
+    <publication_date>1954-07-29</publication_date>
+    <quantity>8</quantity>
+    <price>22.99</price>
+  </book>
+  <book>
+    <title>The Hobbit</title>
+    <authors>
+      <author>J.R.R. Tolkien</author>
+    </authors>
+    <genre>Fantasy</genre>
+    <publisher>George Allen &amp; Unwin</publisher>
+    <publication_date>1937-09-21</publication_date>
+    <quantity>12</quantity>
+    <price>15.99</price>
+  </book>
+  <book>
+    <title>Green Eggs and Ham</title>
+    <authors>
+      <author>Dr. Seuss</author>
+    </authors>
+    <genre>Children's Literature</genre>
+    <publisher>Random House</publisher>
+    <publication_date>1960-08-12</publication_date>
+    <quantity>20</quantity>
+    <price>6.99</price>
+  </book>
+</inventory>
